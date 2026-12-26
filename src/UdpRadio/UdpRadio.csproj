@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>UdpRadio</AssemblyName>
+    <RootNamespace>UdpRadio</RootNamespace>
+    <Product>UDP Radio</Product>
+    <AssemblyTitle>UDP Radio</AssemblyTitle>
+    <Description>Yerel ağdaki UDP trafiğini radyo gibi tarar</Description>
+    <Version>0.2.0</Version>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\udpradio.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="WPF-UI" Version="4.3.0" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\UdpRadio.Core\UdpRadio.Core.csproj" />
+    <Resource Include="Assets\udpradio.ico" />
+    <Resource Include="Assets\udpradio.png" />
+  </ItemGroup>
+
+</Project>

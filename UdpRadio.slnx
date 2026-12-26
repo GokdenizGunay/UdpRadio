@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/UdpRadio.Core/UdpRadio.Core.csproj" />
+    <Project Path="src/UdpRadio/UdpRadio.csproj" />
+  </Folder>
+</Solution>
