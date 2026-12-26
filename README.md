@@ -2,6 +2,12 @@
 
 Yerel ağdaki UDP trafiğini radyo gibi tarayan program. Kanal = port. Yakaladığı mesajları gösterir; bir kanalda dururken yazdığınız mesajı ağdaki herkese yayınlar.
 
+## Kurulum
+
+[Releases](https://github.com/GokdenizGunay/UdpRadio/releases) sayfasından `UdpRadio.exe` dosyasını indirip çalıştırın. Kurulum gerekmez. Windows 10 ve Windows 11 (64 bit) için.
+
+**SmartScreen:** Exe imzasızdır. "Windows bilgisayarınızı korudu" uyarısı çıkarsa *Ek bilgi › Yine de çalıştır*'a tıklayın.
+
 ## Kullanım
 
 - **Bant göstergesi:** Yeşil alan o an dinlenen parça, turuncu çizgiler istasyonlar, kırmızı ibre bulunduğunuz kanaldır. Tıkladığınız yerin kanalına geçilir.
@@ -28,3 +34,7 @@ Gereksinim: .NET 10 SDK.
 ```
 
 `UdpRadio.exe`, `publish` klasörüne yazılır.
+
+## Lisans
+
+[MIT](LICENSE)
